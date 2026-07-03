@@ -24,7 +24,7 @@ The animation below shows a lung tumor moving mainly in the superior–inferior 
   </em>
 </p>
 
-**Note:** An adaptation of this Lucas–Kanade optical-flow implementation for 2D image registration is available in the [`2D-MR-image-prediction`](https://github.com/pohl-michel/2D-MR-image-prediction) repository, where it is used as the first step of a cine-MR frame-forecasting algorithm. 
+> **Note:** An adaptation of this Lucas–Kanade optical-flow implementation for 2D image registration is available in the [`2D-MR-image-prediction`](https://github.com/pohl-michel/2D-MR-image-prediction) repository, where it is used as the first step of a cine-MR frame-forecasting algorithm. 
 
 
 ## Image data
@@ -99,18 +99,20 @@ Computerized Medical Imaging and Graphics,
 Volume 91,
 2021,
 101941,
-ISSN 0895-6111 [[published version](https://doi.org/10.1016/j.compmedimag.2021.101941)] [[arXiv](https://doi.org/10.48550/arXiv.2207.05951)]
+ISSN 0895-6111 [[published version]](https://doi.org/10.1016/j.compmedimag.2021.101941) [[arXiv]](https://doi.org/10.48550/arXiv.2207.05951)
 
 Two other repositories contain code components supporting the article above:
  - Multivariate time-series forecasting with an RNN trained with RTRL: https://github.com/pohl-michel/time-series-forecasting-rtrl
  - 3D image warping with Nadaraya–Watson kernel regression: https://github.com/pohl-michel/Nadaraya-Watson-3D-image-warping
 
-Please kindly consider citing our article if you use this code in your research. Our implementation of the Lucas–Kanade optical-flow algorithm is based on the pyramidal, iterative framework described in the following article:
+Our implementation of the Lucas–Kanade optical-flow algorithm is based on the pyramidal, iterative framework described in the following article:
 
 Jean-Yves Bouguet, 
 "Pyramidal implementation of the affine Lucas Kanade feature tracker description of the algorithm", 
 Intel corporation 5.1-10 (2001): 4
 [[article]](https://robots.stanford.edu/cs223b04/algo_affine_tracking.pdf)
+
+Please cite the relevant article(s) if you use this code in your research. 
 
 
 ## License
