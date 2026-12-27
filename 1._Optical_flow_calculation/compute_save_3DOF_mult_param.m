@@ -28,6 +28,10 @@ function compute_save_3DOF_mult_param( OFeval_par, path_par, im_par)
                         OF_par.sigma_subspl = OFeval_par.sigma_subspl_tab(sigma_subspl_idx);  
                         
                         compute_3Dof(OF_par, im_par, path_par);
+                        % A single layer has no subsampling step.
+                        if nb_layers == 1
+                            break;
+                        end
                         
                     end
                 end

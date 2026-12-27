@@ -56,6 +56,10 @@ function [ rms_error, best_par ] = rms_of3D( beh_par, OFeval_par, path_par, im_p
                                 % RMS between I and J
                                 rms_t(lyr_idx, sigma_LK_tab_idx, nb_iter_idx, sg_init_idx, sigma_subspl_idx, t-1) = ...
                                                     RMS_two_im3d( I, translate3DIm(J, u_t), beh_par.EVALUATE_IN_ROI, im_par); 
+                                % No further DVFs are saved for a single layer.
+                                if nb_layers == 1
+                                    break;
+                                end
 
                         end
                     end
@@ -84,6 +88,13 @@ function [ rms_error, best_par ] = rms_of3D( beh_par, OFeval_par, path_par, im_p
                         for t=2:im_par.nb_im
                             OF_t_filename = write_3DOF_t_mat_filename( OF_par, path_par, t );
                             delete(OF_t_filename); % for preserving storage
+                        end
+
+                        if nb_layers == 1
+                            % Keep the full grid for parameter selection and reporting.
+                            rms_error(lyr_idx, sigma_LK_tab_idx, nb_iter_idx, sg_init_idx, :) = ...
+                                rms_error(lyr_idx, sigma_LK_tab_idx, nb_iter_idx, sg_init_idx, 1);
+                            break;
                         end
        
                     end
